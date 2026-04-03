@@ -1,0 +1,15 @@
+autogen-agentchat
+autogen-ext
+autogn-core
+gradio
+pinecone-client
+sentence-transformers
+httpx
+trafilatura
+ddgs
+python-dotenv
+fpdf2
+dotenv
+deepeval 
+openai
+pdfkit

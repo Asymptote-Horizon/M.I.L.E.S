@@ -1,0 +1,21 @@
+
+
+3 llms for first round. literature review
+karen select which 3 llms to use. 
+karen select which custom prompt to give to each of them.
+karen select max_consecutive_auto_reply for all. 
+
+
+
+each will run asynchronously reading the sources, plus the prompt.
+
+we will wait to get all three responses.
+
+once we get it, all or 2 or 1, 
+
+negotiator agent
+read all the responses. analyse the co
+
+
+max_consecutive_auto_reply 
+
